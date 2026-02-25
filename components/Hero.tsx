@@ -5,19 +5,14 @@ import { APP_DATA } from '../constants';
 export const Hero = () => {
   return (
     <section id="inicio" className="relative h-screen w-full overflow-hidden flex items-center justify-center">
-      {/* Background Video/Image Overlay */}
+      {/* Background Image Overlay */}
       <div className="absolute inset-0 z-0">
-        <video
-          autoPlay
-          muted
-          loop
-          playsInline
-          poster={APP_DATA.courts[0].image}
+        <img
+          src={APP_DATA.courts[0].image}
+          alt="Prime Padel Background"
           className="w-full h-full object-cover scale-105"
-        >
-          <source src={APP_DATA.hero.videoUrl} type="video/mp4" />
-        </video>
-        <div className="absolute inset-0 bg-gradient-to-b from-prime/80 via-prime/60 to-deep z-10" />
+        />
+        <div className="absolute inset-0 bg-gradient-to-b from-prime/90 via-prime/70 to-deep z-10" />
       </div>
 
       <div className="relative z-20 max-w-5xl mx-auto px-12 text-center">

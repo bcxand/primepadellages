@@ -56,6 +56,7 @@ export const Kids = () => {
                 src={APP_DATA.kids.image}
                 alt="Kids Padel"
                 className="w-full h-full object-cover"
+                loading="lazy"
               />
             </div>
             <div className="absolute -bottom-6 -right-6 w-40 h-40 bg-gold rounded-full flex items-center justify-center text-center p-6 -rotate-12 shadow-xl border-4 border-white">

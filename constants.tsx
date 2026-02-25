@@ -16,7 +16,6 @@ export const APP_DATA = {
     subtitle: '5 quadras internacionais • Ambiente climatizado • Área gourmet • Espaço kids seguro',
     ctaPrimary: 'AGENDAR HORÁRIO AGORA',
     ctaSecondary: 'FALAR NO WHATSAPP',
-    videoUrl: 'https://cdn.pixabay.com/video/2023/10/22/186104-877286121_large.mp4', // Placeholder video
     logoUrl: 'https://i.imgur.com/H2JNEqY.png',
   },
   highlights: [
@@ -62,35 +61,35 @@ export const APP_DATA = {
       id: 'eqi',
       name: 'Quadra EQI/DGI Investimentos',
       description: 'A joia da coroa. Localizada no centro do complexo com visão privilegiada.',
-      image: 'https://padelmagazine.fr/wp-content/uploads/2023/10/17385996__B4A1521_Yasmine_Akki_20230910_185440-scaled.jpg',
+      image: 'https://i.imgur.com/VL26wov.jpeg',
       specs: ['Piso Mondo STX', 'LED 400W', 'Climatização Central'],
     },
     {
       id: 'ademicon',
       name: 'Quadra Ademicon',
       description: 'Desenvolvida para treinos de alta intensidade e competições oficiais.',
-      image: 'https://padelproshop.com/cdn/shop/articles/mejorset-asi-es-la-pista-oficial-de-premier-padel-portada-v2_bdd87362-8fc9-470e-81b2-9378fe809d40.webp?v=1760947419&width=1600',
+      image: 'https://i.imgur.com/BesL5nP.jpeg',
       specs: ['Vidro Temperado 12mm', 'Iluminação Anti-ofuscante', 'Acústica Tratada'],
     },
     {
       id: 'boticario',
       name: 'Quadra O Boticário',
       description: 'Agilidade e performance. Ideal para jogos rápidos e dinâmicos.',
-      image: 'https://i.ytimg.com/vi/rSIvS-Skg28/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLAu4RIK7htRAjK7gwzfQC_ATFFlPA',
+      image: 'https://i.imgur.com/MbmLutX.jpeg',
       specs: ['Piso de Alta Tração', 'Espaço Amplo de Recuo', 'Ventilação Natural'],
     },
     {
       id: 'antidoto',
       name: 'Quadra Antídoto',
       description: 'Onde a técnica encontra o conforto. Perfeita para clínicas e aulas.',
-      image: 'https://padelmagazine.fr/wp-content/uploads/2023/10/17385996__B4A1521_Yasmine_Akki_20230910_185440-scaled.jpg',
+      image: 'https://i.imgur.com/7mgl9Yx.jpeg',
       specs: ['Câmeras para Análise', 'Sistema de Som Integrado', 'Área de Descanso'],
     },
     {
       id: 'rrtur',
       name: 'Quadra RRTUR',
       description: 'A quadra dos grandes momentos. Integrada à área social.',
-      image: 'https://padelproshop.com/cdn/shop/articles/mejorset-asi-es-la-pista-oficial-de-premier-padel-portada-v2_bdd87362-8fc9-470e-81b2-9378fe809d40.webp?v=1760947419&width=1600',
+      image: 'https://i.imgur.com/mNFp2vx.jpeg',
       specs: ['Vista Panorâmica', 'Acesso Direto ao Bar', 'Iluminação de Show'],
     },
   ],
@@ -125,6 +124,6 @@ export const APP_DATA = {
     hours: 'Seg, Ter, Qui, Sex: 06h às 23h | Qua: 03h às 23h | Sáb: 09h às 23h | Dom: 09h às 20h',
   },
   kids: {
-    image: 'https://thebandeja.com/wp-content/uploads/2023/03/IMG_7557.jpg'
+    image: 'https://i.imgur.com/cD869Cf.jpeg'
   }
 };

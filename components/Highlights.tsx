@@ -40,6 +40,7 @@ export const Highlights = () => {
               src={APP_DATA.courts[0].image} 
               alt="Quadras" 
               className="absolute inset-0 w-full h-full object-cover opacity-30 group-hover:scale-105 transition-transform duration-700"
+              loading="lazy"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-deep via-deep/20 to-transparent" />
             <div className="relative h-full p-8 flex flex-col justify-end">

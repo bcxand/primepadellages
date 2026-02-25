@@ -49,6 +49,7 @@ export const About = () => {
               src={APP_DATA.courts[0].image}
               alt="Prime Padel Lifestyle"
               className="w-full h-full object-cover"
+              loading="lazy"
             />
             <div className="absolute inset-0 bg-prime/20 mix-blend-multiply" />
           </motion.div>
